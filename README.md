@@ -35,6 +35,8 @@ iOS reads the rendering canvas size from `com.apple.iokit.IOMobileGraphicsFamily
 
 Download the IPA from [Releases](../../releases). It's unsigned, so sign it with your own certificate and provisioning profile before installing.
 
+ResSet 27 writes the resolution through the iCloud Drive (CloudDocs) file provider, so the signed app needs its iCloud container. When you sign, turn on **Match provisioning identifier** and **Enable push notifications** so the profile isn't trimmed, and keep **iCloud Drive** on in Settings. Without this you get `no carrier bookmark`, or Apply does nothing.
+
 1. Open ResSet 27 on the target device.
 2. Pick a preset, or enter width and height.
 3. Tap **Save**, then **Apply Changes**.
